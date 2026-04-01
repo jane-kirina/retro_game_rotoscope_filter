@@ -1,0 +1,6 @@
+test_env/
+__pycache__/
+
+requirements.txt
+app/
+data/video/
