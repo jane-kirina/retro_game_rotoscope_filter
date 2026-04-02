@@ -5,5 +5,5 @@ yolo11n-seg.pt
 requirements.txt
 
 app/
-data/video/
+# data/video/
 src/pose/test.py

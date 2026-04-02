@@ -1,7 +1,9 @@
 # Retro Game Rotoscope Filter
 
 (Retro Rotoscope Filter for Human Video)
+### **[project in the process]**
 
+## The goal
 Built computer vision pipeline that converts human video into retro-style animation using **human segmentation, pose estimation, contour-based rendering, and temporal smoothing**. Implemented offline video modes, optimized frame processing, and evaluated visual quality and performance with FPS/latency benchmarks
 
 - **Keywords**: *segmentation + pose + stylized contour/vector render*
@@ -62,11 +64,10 @@ General pipeline:
 
 ## Dev log
 
-
-| Day   | What has been done                                                                                                                                                                                                                                                                                       | Time |
-| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- |
-| **1** | Created a repo<br>Project structure, <br>Added datasets(video)<br>Selected stack<br>Added simple functions to read, play and save video                                                                                                                                                                  | 4h   |
-| 2     | Changed architecture of code<br>Research: YOLO Segmentation and MediaPipe Pose<br><br>Added segmentation:<br>- connect the model<br>- get a mask<br><br>Added Pose estimation:<br>- Video with skeleton overlay<br><br>Added filter<br>- remove the background<br>- highlight person<br>- draw keypoints | 4h   |
-|       |                                                                                                                                                                                                                                                                                                          |      |
+| Day   | What has been done                                                                                                                                                                                                                                                                                                                                    | Time |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- |
+| **1** | Created a repo<br>Project structure, <br>Added datasets(video)<br>Selected stack<br>Added simple functions to read, play and save video                                                                                                                                                                                                               | 4h   |
+| 2     | Changed architecture of code<br>Research: YOLO Segmentation and MediaPipe Pose<br><br>Added segmentation:<br>- connect the model<br>- get a mask<br><br>Added Pose estimation:<br>- Video with skeleton overlay<br><br>Added segmentation + pose to pipeline<br><br>Added filter<br>- remove the background<br>- highlight person<br>- draw keypoints | 6h   |
+|       |                                                                                                                                                                                                                                                                                                                                                       |      |
 
 

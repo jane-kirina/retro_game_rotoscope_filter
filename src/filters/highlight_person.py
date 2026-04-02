@@ -2,6 +2,10 @@ import cv2
 import numpy as np
 
 class HighlightPersonFilter:
+    '''
+    Darkens background but keeps person visible
+    '''
+
     def __init__(self, 
                  background_darkness: float = 0.25):
         self.background_darkness = background_darkness

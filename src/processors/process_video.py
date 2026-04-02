@@ -130,7 +130,6 @@ class VideoProcessor:
 
             # ---
             # progress of saving video, manual log/check
-            writer.write(processed_frame)
             frame_id += 1
             
             if frame_id % 100 == 0:
