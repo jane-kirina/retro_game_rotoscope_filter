@@ -1,13 +1,10 @@
 MediaPipe:
-- [MediaPipe Solutions guide](https://ai.google.dev/edge/mediapipe/solutions/guide)
 - [MediaPipe Tasks](https://ai.google.dev/edge/mediapipe/solutions/tasks)
 
 Ultralytics Yolo:
 - [Pose Estimation](https://docs.ultralytics.com/tasks/pose/)
 - [Instance Segmentation](https://docs.ultralytics.com/tasks/segment/)
 - [Object Detection Datasets Overview](https://docs.ultralytics.com/datasets/detect/)
-
-
 
 
 Google AI Edge:
@@ -24,18 +21,8 @@ OpenCV:
 - [Image Segmentation with Distance Transform and Watershed Algorithm ](https://docs.opencv.org/3.4/d2/dbd/tutorial_distance_transform.html)
 
 
-
-
-
-
-
-
 Docs:
 - [Ultralytics Yolo](https://docs.ultralytics.com/)
 - [OpenCV](https://docs.opencv.org/4.x/pages.html)
-
-
-
-
-
+- [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide)
 

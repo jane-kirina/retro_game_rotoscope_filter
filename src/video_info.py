@@ -13,12 +13,12 @@ class VideoInfo:
     fps: float
     width: int
     height: int
-    delay_option: int = 900
+    delay_option: int = 1000
 
     @property
     def delay(self) -> int:
-        if self.fps <= 0:
-            return 30
+        # if self.fps <= 0:
+            # return 30
         return int(self.delay_option / self.fps)
     
     @property

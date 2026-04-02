@@ -2,21 +2,22 @@ import cv2
 from pathlib import Path
 
 # Custom
-from src.VideoInfo import VideoInfo
+from src.video_info import VideoInfo
 
 # Constants
 VIDEO_DIR = Path('././data/video')
 OUTPUT_DIR = VIDEO_DIR / 'outputs'
 
 '''
-Class insted of functions:
-- later to add subclass with different filters
-    - RotoscopeVideoProcessor
-    - EdgeDetectionVideoProcessor
-    - PoseVideoProcessor
+Base class with I/O logic:
+- open video
+- read frames
+- play
+- save
+- run loop
+- call process_frame(frame)
 '''
-
-class VideoProessor:
+class VideoProcessor:
     def __init__(self,
                  input_path: Path,
                  output_dir: Path,
@@ -73,6 +74,10 @@ class VideoProessor:
         # Filter logic. For now, returns original frame unchanged
         return frame
     
+    def close(self):
+        # For modules like MediaPipe
+        pass
+
     def play(self):
         v_cap = self.open_video()
 
@@ -94,8 +99,10 @@ class VideoProessor:
             if not ret:
                 print("End of video or error occurred")
                 break
-            
-            cv2.imshow(self.window_name, frame)
+
+            processed_frame = self.process_frame(frame)
+
+            cv2.imshow(self.window_name, processed_frame)
 
             if cv2.waitKey(vid_info.delay) & 0xFF == ord('q'):
                 break
@@ -114,10 +121,21 @@ class VideoProessor:
         if v_cap is None:
             return
 
+        frame_id = 0
+
         while True:
             ret, frame = v_cap.read()
             if not ret:
                 break
+
+            # ---
+            # progress of saving video, manual log/check
+            writer.write(processed_frame)
+            frame_id += 1
+            
+            if frame_id % 100 == 0:
+                print(f"Processed {frame_id}/{info.frame_count}")  
+            # ---
 
             processed_frame = self.process_frame(frame)
             writer.write(processed_frame)

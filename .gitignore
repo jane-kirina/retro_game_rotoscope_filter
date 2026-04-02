@@ -1,6 +1,9 @@
 test_env/
 __pycache__/
+yolo11n-seg.pt
 
 requirements.txt
+
 app/
 data/video/
+src/pose/test.py

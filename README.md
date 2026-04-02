@@ -11,8 +11,8 @@ Built computer vision pipeline that converts human video into retro-style animat
 
 ## Tech stack
 - Python, OpenCV. NumPy
-- MediaPipe Pose, segmentation:
-    - YOLO segmentation
+- YOLO segmentation
+- MediaPipe Pose
 - Ultralytics segmentation + pose
 - (optional) ffmpeg/moviepy for export
 
@@ -60,10 +60,13 @@ General pipeline:
 - Neon outline
 
 
-
 ## Dev log
 
-| Day   | What has been done                                                                                                                      | Time |
-| ----- | --------------------------------------------------------------------------------------------------------------------------------------- | ---- |
-| **1** | Created a repo<br>Project structure, <br>Added datasets(video)<br>Selected stack<br>Added simple functions to read, play and save video | 4h   |
+
+| Day   | What has been done                                                                                                                                                                                                                                                                                       | Time |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- |
+| **1** | Created a repo<br>Project structure, <br>Added datasets(video)<br>Selected stack<br>Added simple functions to read, play and save video                                                                                                                                                                  | 4h   |
+| 2     | Changed architecture of code<br>Research: YOLO Segmentation and MediaPipe Pose<br><br>Added segmentation:<br>- connect the model<br>- get a mask<br><br>Added Pose estimation:<br>- Video with skeleton overlay<br><br>Added filter<br>- remove the background<br>- highlight person<br>- draw keypoints | 4h   |
+|       |                                                                                                                                                                                                                                                                                                          |      |
+
 
